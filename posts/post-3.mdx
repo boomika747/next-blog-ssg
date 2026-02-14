@@ -1,0 +1,23 @@
+---
+title: "Dynamic Routing in Next.js"
+date: "2024-01-03"
+author: "Boomika"
+tags: ["Routing"]
+excerpt: "How dynamic routing works in Next.js."
+image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c"
+---
+
+## Dynamic Routes
+
+Create a file like:
+pages/blog/[slug].tsx
+
+
+```js
+export async function getStaticPaths() {
+  return { paths: [], fallback: false };
+}
+Dynamic routing enables scalable blogs.
+
+
+---
